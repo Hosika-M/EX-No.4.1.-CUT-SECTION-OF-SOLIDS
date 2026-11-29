@@ -42,7 +42,19 @@ REQUIREMENTS:
 
 ![image](https://user-images.githubusercontent.com/113594316/198825328-205fac21-1322-4d67-894b-6fd92e454e26.png)
 
-8.Use revolve option to convert 2D to 3D.
+9.Use the Revolve option when the given solid is formed by rotating a two-dimensional profile around a specified axis. Select the profile and axis, then enter the required angle.
+
+10.Examine the completed solid using the front, top, side, and isometric views to check its shape and dimensions.
+
+11.Identify the cutting plane indicated in the given drawing and position it so that it intersects the solid at the required location.
+
+12.Use the appropriate section-analysis or cutting tool in Fusion 360 to display the cut section of the solid.
+
+13.Observe the cross-sectional profile formed by the cutting plane and compare it with the required engineering drawing.
+
+14.Make any necessary corrections to the model or cutting-plane position to obtain the required section.
+
+15.Save the final design and inspect the completed solid and its cut section.
 
 ![image](https://user-images.githubusercontent.com/113594316/198825337-455049de-f053-48b8-9dd0-ebeb189c0dde.png)
 
