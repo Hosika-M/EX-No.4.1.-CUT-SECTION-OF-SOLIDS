@@ -6,9 +6,13 @@ To create the solid model from given drawing and section the solid model
 
 ## REQUIREMENTS:
 REQUIREMENTS:
+
 1.Software: Autodesk Fusion 360.
+
 2.Operating System: Windows 10 or a compatible operating system, with 3.16 GB RAM and integrated graphics of 1 GB or more as mentioned in the original reference.
+
 3.Internet Connection: Download speed of 2.5 Mbps or faster and upload speed of 500 Kbps or faster.
+
 4.Input Devices: Computer or laptop with a keyboard and mouse.
 
 
@@ -28,6 +32,7 @@ REQUIREMENTS:
 ![image](https://user-images.githubusercontent.com/113594316/198825282-0d3de4b8-b6d9-446a-ae2a-461955057399.png)
 
 6.Use the Inspect feature to measure the dimensions of the sketch and verify them against the given drawing.
+
 7.After completing and checking the sketch, select Finish Sketch to exit the sketching environment.
 
 
