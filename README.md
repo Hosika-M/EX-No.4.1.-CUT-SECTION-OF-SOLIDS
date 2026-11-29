@@ -35,14 +35,10 @@ REQUIREMENTS:
 
 7.After completing and checking the sketch, select Finish Sketch to exit the sketching environment.
 
+![image](https://user-images.githubusercontent.com/113594316/198825314-b90f6aba-da26-4f0d-8d61-a03e8ad0d765.png).
 
-![image](https://user-images.githubusercontent.com/113594316/198825301-194365b4-69d2-42ad-8545-a68d3ca1f442.png)
+8.Select the Extrude option to convert the two-dimensional sketch into a three-dimensional solid. Enter the required extrusion distance and confirm the operation.
 
-
-
-![image](https://user-images.githubusercontent.com/113594316/198825314-b90f6aba-da26-4f0d-8d61-a03e8ad0d765.png)
-
-7.Use extrude option to convert 3D model from sketch
 
 ![image](https://user-images.githubusercontent.com/113594316/198825328-205fac21-1322-4d67-894b-6fd92e454e26.png)
 
