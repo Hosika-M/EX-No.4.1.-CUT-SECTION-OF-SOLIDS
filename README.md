@@ -1,3 +1,4 @@
+
 # EX No.4.1. CUT SECTION OF SOLIDS
 ## DATE:16-11-2026
 
@@ -62,6 +63,13 @@ REQUIREMENTS:
 ![image](https://user-images.githubusercontent.com/113594316/198825351-b514a4e7-06af-4ee0-8197-e8267749f8a8.png)
 
 ## OUTPUT:
+
+<img width="1907" height="947" alt="Screenshot 2026-11-28 215555" src="https://github.com/user-attachments/assets/c89996c6-b18a-4199-87cb-675f604c2fed" />
+
+
+<img width="951" height="666" alt="Screenshot 2026-11-28 215411" src="https://github.com/user-attachments/assets/8cc7c210-9584-4da7-af22-98489258f994" />
+
+
 
 ## RESULT:
 
