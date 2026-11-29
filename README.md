@@ -14,12 +14,15 @@ REQUIREMENTS:
 
 ## PROCEDURE:
 1.Open Autodesk Fusion 360 and create a new design file. Save the file with a suitable name for easy identification.
+
 2.Select the Create Sketch icon and choose the appropriate plane for drawing the given profile.
+
 3.Use sketching features such as Line, Circle, Arc, Rectangle, and Polygon to construct the required sketch according to the engineering drawing.
 
 ![image](https://user-images.githubusercontent.com/113594316/198825274-c6a8d3ee-fb19-4641-b915-8d2e000c40a8.png).
 
 4.Apply the necessary dimensions and constraints to maintain the correct size, position, and proportions of the sketch.
+
 5.Use sketch-modifying features such as Trim, Mirror, Move, and other suitable tools to edit the sketch and remove unwanted geometry.
 
 ![image](https://user-images.githubusercontent.com/113594316/198825282-0d3de4b8-b6d9-446a-ae2a-461955057399.png)
